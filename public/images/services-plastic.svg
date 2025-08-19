@@ -1,0 +1,10 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="50" y="50" width="300" height="200" rx="15" fill="#4F46E5"/>
+<path d="M100 100L150 150L100 200H300V100H100Z" fill="#6366F1"/>
+<circle cx="150" cy="150" r="30" fill="#818CF8"/>
+<path d="M250 120L280 150L250 180H220V120H250Z" fill="#A78BFA"/>
+<path d="M120 120L180 120L180 180L120 180L120 120Z" fill="#C4B5FD"/>
+<path d="M220 120L280 120L280 180L220 180L220 120Z" fill="#DDD6FE"/>
+<text x="125" y="155" font-family="Arial" font-size="20" fill="white" font-weight="bold">S</text>
+<text x="235" y="155" font-family="Arial" font-size="20" fill="white" font-weight="bold">I</text>
+</svg>
